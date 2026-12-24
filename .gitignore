@@ -7,3 +7,4 @@ checkpoints/
 *.pt
 predictions.csv
 data/*.npy
+*.egg-info/
